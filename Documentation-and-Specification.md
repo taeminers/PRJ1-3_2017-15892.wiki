@@ -22,7 +22,7 @@ Specific Requirements and Specifications for the following project.
 
 * [2022_1-3_documentation.pdf](https://github.com/taeminers/PRJ1-3_2017-15892/files/10146745/2022_1-3_documentation.pdf)
 * [2022_1-3_Messages.pdf](https://github.com/taeminers/PRJ1-3_2017-15892/files/10146746/2022_1-3_Messages.pdf)
-* 
+* [Project 1-3.pdf](https://github.com/taeminers/PRJ1-3_2017-15892/files/10146751/Project.1-3.pdf)
 
 
 
